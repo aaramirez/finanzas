@@ -1,0 +1,11 @@
+# Finanzas
+
+> El valor del dinero en el tiempo, el VAN y la TIR, los estados financieros, el costo de capital y la valoración de empresas, junto con los sistemas que hacen las finanzas de una empresa: el ERP, la facturación electrónica, la tesorería, la conciliación y el cierre automatizados, la planificación, los tableros y el modelo financiero en hoja de cálculo y en Python.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/finanzas/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/finanzas/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/finanzas/temario.md)
